@@ -1,0 +1,17 @@
+[package]
+name = "comp-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Desktop visualization, demo generator, and benchmark CLI for comp-core"
+
+[features]
+default = ["image-io"]
+image-io = ["dep:image"]
+
+[dependencies]
+comp-core = { path = "../comp-core" }
+# Lightweight JPG/PNG/BMP loader & encoder.
+# In fully offline environments without crates.io cache, pass `--no-default-features`
+# to fall back to the built-in zero-dependency pure Rust BMP/PPM codec.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp"], optional = true }

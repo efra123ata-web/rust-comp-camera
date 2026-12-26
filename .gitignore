@@ -1,0 +1,29 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Local CLI test & personal photo outputs
+/output_demo/
+/output_my_photo/
+
+# Android / Gradle build & machine-local configs
+android-app/.gradle/
+android-app/.kotlin/
+android-app/.idea/
+android-app/local.properties
+android-app/build/
+android-app/app/build/
+android-app/app/src/main/jniLibs/
+*.apk
+*.aab
+*.so
+*.jks
+*.keystore
+*.iml
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.gemini-plans/

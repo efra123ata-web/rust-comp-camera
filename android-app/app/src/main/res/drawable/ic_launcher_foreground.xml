@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer machined silver lens barrel ring -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFD8DCE2"
+        android:fillColor="#FF0D0E11" />
+    <!-- Subtle inner optical barrel ring -->
+    <path
+        android:pathData="M54,30 A24,24 0 1,1 53.99,30 Z"
+        android:strokeWidth="0.9"
+        android:strokeColor="#55FFFFFF"
+        android:fillColor="#00000000" />
+    <!-- Precision 6-blade geometric aperture iris -->
+    <path
+        android:pathData="M54,30 L64,46 L54,46 Z"
+        android:fillColor="#FF252932"
+        android:strokeWidth="0.7"
+        android:strokeColor="#88FFFFFF" />
+    <path
+        android:pathData="M74.8,42 L59,54 L64,46 Z"
+        android:fillColor="#FF1D2028"
+        android:strokeWidth="0.7"
+        android:strokeColor="#88FFFFFF" />
+    <path
+        android:pathData="M74.8,66 L54,62 L59,54 Z"
+        android:fillColor="#FF2A2E38"
+        android:strokeWidth="0.7"
+        android:strokeColor="#88FFFFFF" />
+    <path
+        android:pathData="M54,78 L44,62 L54,62 Z"
+        android:fillColor="#FF22252E"
+        android:strokeWidth="0.7"
+        android:strokeColor="#88FFFFFF" />
+    <path
+        android:pathData="M33.2,66 L49,54 L44,62 Z"
+        android:fillColor="#FF1C1F26"
+        android:strokeWidth="0.7"
+        android:strokeColor="#88FFFFFF" />
+    <path
+        android:pathData="M33.2,42 L54,46 L49,54 Z"
+        android:fillColor="#FF272B34"
+        android:strokeWidth="0.7"
+        android:strokeColor="#88FFFFFF" />
+    <!-- Dark center optical element -->
+    <path
+        android:pathData="M54,47 A7,7 0 1,1 53.99,47 Z"
+        android:fillColor="#FF060607"
+        android:strokeWidth="1.0"
+        android:strokeColor="#FFD8B26E" />
+    <!-- Signature Leica red badge dot -->
+    <path
+        android:pathData="M76,30 A3.5,3.5 0 1,1 75.99,30 Z"
+        android:fillColor="#FFE02E24" />
+</vector>
